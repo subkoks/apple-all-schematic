@@ -14,7 +14,7 @@ mac-alias==2.2.3
     #   ds-store
 macholib==1.16.4
     # via pyinstaller
-packaging==26.3
+packaging==26.4
     # via
     #   pyinstaller
     #   pyinstaller-hooks-contrib
